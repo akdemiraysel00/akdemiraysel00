@@ -72,7 +72,15 @@ projects, research, and professional training.
 - Exploring digital modulation techniques
 - Developing software-defined radio applications
 - Building a professional software portfolio
+## GitHub Statistics
 
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=akdemiraysel00&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akdemiraysel00&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/aysel-a-996a33349/)
